@@ -14,7 +14,7 @@ function pesan() {
   document.getElementById("pesan").value = "";
 }
 function geminiChatAi(prompt) {
-  const apiKey = "AIzaSyBGTLlqrFMZk42Wt2pfPrAdpDYF-bEPaKc";
+  const apiKey = "api_KEY";
   return fetch(
     `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`,
     {
